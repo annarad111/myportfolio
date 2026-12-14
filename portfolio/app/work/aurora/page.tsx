@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import ProjectMedia from '@/components/ProjectMedia';
+import {projects} from '@/lib/showcase';
 import styles from '@/components/FreelancePortfolio.module.css';
 export const metadata: Metadata = { title: 'Aurora — Product case study | Ana Rădulescu', description: 'A hotel revenue workspace: from signal to evidence, scenario and decision.' };
 const features = [
@@ -13,6 +15,7 @@ const features = [
 export default function AuroraCaseStudy(){return <main className={styles.site}>
 <header className={styles.header}><Link href="/">← Ana / Selected work</Link><a className={styles.navCta} href="https://aurora.radulescuana111.workers.dev/">Open live demo ↗</a></header>
 <section className={styles.section}><p className={styles.eyebrow}>Product case study / Juyo frontend assessment / 2026</p><h1>Aurora.<br/><em>Revenue, with clarity.</em></h1><p className={styles.lead}>A revenue workspace for hotel teams: investigate performance, verify figures and record what to do next.</p><p>One-day assessment prototype · Fictional demo property · Product research, design and engineering</p><a className={styles.primary} href="https://aurora.radulescuana111.workers.dev/">Explore live demo ↗</a></section>
+<ProjectMedia project={projects.find(p=>p.slug==='aurora')!}/>
 <section className={styles.work}><p className={styles.eyebrow}>01 / Discovery</p><h2>From signal to action.</h2><p className={styles.lead}>Revenue managers need to know what changed, why it changed and what to do about it. Research covered occupancy, ADR, RevPAR, booking pace and channel costs, alongside a review of Kassandra, Power BI, Tableau, IDeaS and Anaplan.</p><div className={styles.serviceGrid}>{[['Signal','What changed?'],['Analysis','What caused it?'],['Follow-up','What can we do?']].map(([a,b])=><article className={styles.service} key={a}><h3>{a}</h3><p>{b}</p></article>)}</div></section>
 <section className={styles.section}><p className={styles.eyebrow}>02 / Cognitive Clarity Design System</p><h2>Evidence in the flow.</h2><p className={styles.lead}>Quiet surfaces, readable typography, tabular figures, clear action hierarchy and labelled status colours help users scan, investigate and act.</p><div className={styles.serviceGrid}>{features.map(([a,b])=><article className={styles.service} key={a}><h3>{a}</h3><p>{b}</p></article>)}</div></section>
 <section className={styles.work}><p className={styles.eyebrow}>03 / Demo investigation · fictional data</p><h2>€33,917 below target.</h2><p className={styles.lead}>The fictional Hotel Sablon, Brussels (111 rooms), shows a revenue shortfall for 1–17 November 2026. A revenue bridge explains volume, mix and price; MICE accounts for 83% of the volume effect. A what-if simulator tests recovery assumptions, and Decisions records the next step. These are demo figures, not real client outcomes.</p></section>
