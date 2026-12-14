@@ -8,10 +8,11 @@ const services = [
 ];
 
 const projects = [
-  { name: 'Elada Gold', type: 'Client project / Branding & web', description: 'A jewellery brand website designed and developed from scratch, including brand palette, logo, wireframes and user interface.', mark: 'EG', theme: 'gold', stack: 'Next.js · Figma · Branding' },
+  { name: 'Aurora', type: 'Product case study / Frontend assessment', description: 'A hotel revenue workspace built in one day: investigate performance, verify evidence, simulate scenarios and record decisions using fictional hotel data.', mark: 'A', theme: 'purple', stack: 'React · TypeScript · Cloudflare Workers · D1 · SSE · MCP', href: 'https://aurora.radulescuana111.workers.dev/', caseStudy: '/work/aurora' },
+  { name: 'Elada Gold', type: 'Client project / Real estate', description: 'A real estate website for Romanian buyers exploring Halkidiki, Greece. Brand identity, responsive design and a structured property enquiry flow.', mark: 'EG', theme: 'gold', stack: 'Next.js · Figma · Branding' },
   { name: 'Once Upon a Wonder', type: 'Independent studio / In development', description: 'Personalised digital gifts and interactive stories, combining game development, creative direction and reusable experience architecture.', mark: '✳', theme: 'purple', stack: 'Interactive experiences · 3D · Storytelling' },
   { name: 'Friend in a Pocket', type: 'Independent product / AI', description: 'A personal growth web app with an AI conversational assistant and real-time interaction.', mark: '✺', theme: 'green', stack: 'Next.js · Zustand · AI', href: 'https://friend-in-a-pocket.vercel.app/' },
-  { name: 'CookBuddy', type: 'Independent product / In development', description: 'A mobile-first recipe application with authentication, photos and community interactions.', mark: 'CB', theme: 'orange', stack: 'Expo · React Native · Supabase' },
+  { name: 'CookBuddy', type: 'Independent product / In development', description: 'A mobile-first meal planning and recipe app with AI recipe import, shopping lists, pantry and shared cooking workflows.', mark: 'CB', theme: 'orange', stack: 'Expo · React Native · Supabase' },
 ];
 
 const email = 'radulescuana111@gmail.com';
@@ -22,7 +23,7 @@ export default function FreelancePortfolio() {
     <div className={styles.site}>
       <a className={styles.skip} href="#main">Skip to content</a>
       <header className={styles.header}>
-        <a href="#" className={styles.brand}>ANA<span>®</span><small>Independent creative developer</small></a>
+        <a href="#" className={styles.brand}>ANA<span>✳</span><small>Independent creative developer</small></a>
         <nav aria-label="Main navigation">
           <a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><Link href="/engineering">Engineering</Link>
         </nav>
@@ -32,7 +33,7 @@ export default function FreelancePortfolio() {
         <section className={styles.hero}>
           <div className={styles.heroText}>
             <p className={styles.eyebrow}><span className={styles.dot}/> Available for freelance · Romania / Worldwide</p>
-            <h1>Digital things<br/>with <em>feeling.</em></h1>
+            <h1>Beautiful websites.<br/>Intelligent <em>products.</em></h1>
             <p className={styles.lead}>I design and build distinctive websites, interactive experiences and AI-powered products for ambitious businesses, founders and creative teams.</p>
             <div className={styles.actions}><a className={styles.primary} href="#contact">Start a project ↗</a><a className={styles.secondary} href="#work">Explore my work ↓</a></div>
           </div>
@@ -49,7 +50,7 @@ export default function FreelancePortfolio() {
         </section>
         <section id="work" className={styles.work}>
           <div className={styles.sectionHead}><p className={styles.eyebrow}>02 / Selected work</p><h2>Ideas into<br/><em>experiences.</em></h2><p>A mix of client work and independent products, spanning design, engineering and creative technology.</p></div>
-          <div className={styles.projectGrid}>{projects.map(p=><article key={p.name} className={styles.project}><div className={styles[p.theme]} aria-hidden="true"><span>{p.mark}</span><small>{p.name} / Project identity</small></div><p className={styles.eyebrow}>{p.type}</p><h3>{p.name}</h3><p>{p.description}</p><small>{p.stack}</small>{p.href && <a className={styles.textLink} href={p.href} target="_blank" rel="noopener noreferrer">Explore project ↗</a>}</article>)}</div>
+          <div className={styles.projectGrid}>{projects.map(p=><article key={p.name} className={styles.project}><div className={styles[p.theme]} aria-hidden="true"><span>{p.mark}</span><small>{p.name} / Project identity</small></div><p className={styles.eyebrow}>{p.type}</p><h3>{p.name}</h3><p>{p.description}</p><small>{p.stack}</small>{p.href && <a className={styles.textLink} href={p.href} target="_blank" rel="noopener noreferrer">Explore project ↗</a>}{'caseStudy' in p && p.caseStudy && <Link className={styles.textLink} href={p.caseStudy}>Read case study ↗</Link>}</article>)}</div>
           <Link className={styles.secondary} href="/engineering">View technical portfolio & experience ↗</Link>
         </section>
         <section id="about" className={styles.section}>
