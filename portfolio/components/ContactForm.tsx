@@ -1,7 +1,6 @@
 'use client';
 import {useState,useRef,type FormEvent} from 'react';
 import styles from './ProjectBuilder.module.css';
-import CreativeUniverse, {type UniverseKind} from './CreativeUniverse';
 const options=[
  {name:'Business website',icon:'▤',description:'A distinctive home for your brand',kind:'web'},
  {name:'Landing page',icon:'↗',description:'A focused page for your next launch',kind:'web'},
@@ -44,7 +43,7 @@ export default function ContactForm(){
  <aside className={styles.visual} aria-label="Illustrative project concept preview">
  <div className={styles.visualTop}><span><i/> LIVE CONCEPT</span><span>0{step+1} / 03</span></div>
  <div className={styles.canvas} data-kind={kind} data-step={step}>
- <div className={styles.orbit}/><div className={styles.orbitTwo}/><div className={styles.universeBackdrop}><CreativeUniverse kind={kind as UniverseKind}/></div>
+ <div className={styles.orbit}/><div className={styles.orbitTwo}/>
  <div className={styles.mockup} key={kind}>
  <div className={styles.chrome}><i/><i/><i/><b>{kind==='mobile'?'APP':kind==='ai'?'WORKSPACE':kind==='shop'?'STORE':'YOUR BRAND'}</b></div>
  <div className={styles.mockBody}>
