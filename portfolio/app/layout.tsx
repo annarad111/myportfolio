@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Ana-Maria Rădulescu — Frontend Engineer',
-  description: 'Frontend Engineer building games, motion and interfaces with React, TypeScript and Next.js.',
+  title: 'Ana-Maria Rădulescu — Freelance Web Developer & Designer',
+  description: 'Independent creative developer designing and building custom websites, interactive experiences and AI-powered products for businesses and agencies.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
