@@ -1,5 +1,5 @@
-import EditorialPortfolio from '@/components/EditorialPortfolio';
+import FreelancePortfolio from '@/components/FreelancePortfolio';
 
 export default function Home() {
-  return <EditorialPortfolio />;
+  return <FreelancePortfolio />;
 }
